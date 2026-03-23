@@ -1,0 +1,124 @@
+.flash-feed {
+  display: grid;
+  gap: 16px;
+}
+
+.flash-panel,
+.watch-panel {
+  padding-bottom: 18px;
+}
+
+.flash-list,
+.watch-list {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+}
+
+.flash-list {
+  max-height: 520px;
+  overflow: auto;
+}
+
+.flash-item,
+.watch-item {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.01)),
+    rgba(255, 255, 255, 0.02);
+  color: inherit;
+  text-align: left;
+}
+
+.flash-item {
+  padding: 14px;
+}
+
+.flash-item.is-active,
+.watch-item.is-active {
+  border-color: rgba(86, 214, 255, 0.4);
+  background: rgba(86, 214, 255, 0.08);
+}
+
+.flash-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  color: var(--text-low);
+  font: 600 0.72rem/1.2 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.watch-topline {
+  margin-bottom: 10px;
+}
+
+.flash-item strong,
+.watch-item strong {
+  display: block;
+  color: var(--text-high);
+}
+
+.flash-item p,
+.watch-item p {
+  margin: 6px 0;
+  color: var(--text-mid);
+  line-height: 1.45;
+}
+
+.flash-footline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.flash-item small {
+  display: block;
+}
+
+.flash-domain-chip {
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  padding: 5px 8px;
+  color: var(--text-low);
+  font: 600 0.66rem/1 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.watch-item {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 12px 14px;
+}
+
+.watch-item > span {
+  color: var(--ice);
+  font: 700 0.78rem/1 var(--font-mono);
+  letter-spacing: 0.16em;
+}
+
+.severity-pill {
+  border-radius: 999px;
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.severity-pill.critical {
+  color: var(--crimson);
+}
+
+.severity-pill.elevated {
+  color: var(--amber);
+}
+
+.severity-pill.routine {
+  color: var(--cyan);
+}

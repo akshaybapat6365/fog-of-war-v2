@@ -1,0 +1,47 @@
+{
+  "name": "fog-of-war-v2",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n ui,api -c cyan,magenta \"npm:dev:ui\" \"npm:dev:api\"",
+    "dev:ui": "vite",
+    "dev:api": "tsx watch --clear-screen=false server/index.js --dev",
+    "server": "node server/index.js",
+    "local:start": "node scripts/local-stack.mjs start",
+    "local:status": "node scripts/local-stack.mjs status",
+    "local:stop": "node scripts/local-stack.mjs stop",
+    "local:logs": "node scripts/local-stack.mjs logs",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview --host 127.0.0.1 --port 4601 --strictPort",
+    "test": "node --test tests/backend/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@deck.gl/layers": "^9.1.13",
+    "@deck.gl/mapbox": "^9.1.13",
+    "@deck.gl/react": "^9.1.13",
+    "date-fns": "^4.1.0",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "maplibre-gl": "^5.10.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-map-gl": "^8.1.0",
+    "rss-parser": "^3.13.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.57.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.4.0",
+    "tsx": "^4.20.6",
+    "vite": "^8.0.1",
+    "vitest": "^3.2.4"
+  }
+}

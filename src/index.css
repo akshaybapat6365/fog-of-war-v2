@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #04070c;
+  --surface: rgba(8, 13, 21, 0.88);
+  --surface-2: rgba(10, 18, 29, 0.95);
+  --line: rgba(136, 162, 188, 0.14);
+  --line-strong: rgba(136, 162, 188, 0.24);
+  --text-high: #eef5ff;
+  --text-mid: #b8c6d8;
+  --text-low: #728397;
+  --cyan: #56d6ff;
+  --ice: #8adfff;
+  --amber: #ffd65f;
+  --ember: #ff8c5a;
+  --crimson: #ff5d82;
+  --shadow:
+    0 28px 60px rgba(0, 0, 0, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  --font-display: 'Chakra Petch', sans-serif;
+  --font-sans: 'Instrument Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  color-scheme: dark;
+  font: 500 16px/1.5 var(--font-sans);
+  color: var(--text-mid);
+  background:
+    radial-gradient(circle at 14% 14%, rgba(86, 214, 255, 0.18), transparent 24%),
+    radial-gradient(circle at 82% 0%, rgba(255, 140, 90, 0.16), transparent 26%),
+    radial-gradient(circle at 60% 100%, rgba(255, 213, 95, 0.08), transparent 28%),
+    var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+body::before,
+body::after {
+  position: fixed;
+  inset: 0;
+  content: '';
+  pointer-events: none;
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.4;
+}
+
+body::after {
+  background:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03), transparent 22%),
+    radial-gradient(circle at center, transparent 40%, rgba(0, 0, 0, 0.26) 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: #031019;
+  background: rgba(86, 214, 255, 0.9);
+}

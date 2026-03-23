@@ -1,0 +1,137 @@
+.operations-board {
+  display: grid;
+  gap: 16px;
+}
+
+.operations-panel,
+.hotspot-panel,
+.corridor-panel,
+.entity-panel,
+.evidence-panel {
+  padding-bottom: 18px;
+}
+
+.priority-grid,
+.hotspot-list,
+.corridor-list,
+.entity-list {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+}
+
+.priority-grid {
+  max-height: 360px;
+  overflow: auto;
+}
+
+.priority-card,
+.hotspot-card,
+.corridor-card,
+.entity-card {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)),
+    rgba(255, 255, 255, 0.02);
+}
+
+.priority-card {
+  padding: 14px;
+  color: inherit;
+  text-align: left;
+}
+
+.priority-card.is-active {
+  border-color: rgba(86, 214, 255, 0.4);
+  background: rgba(86, 214, 255, 0.08);
+}
+
+.priority-card strong,
+.hotspot-card strong,
+.corridor-card strong,
+.entity-card strong {
+  display: block;
+  color: var(--text-high);
+}
+
+.priority-card p,
+.hotspot-card p,
+.corridor-card p,
+.entity-card p {
+  margin: 6px 0 0;
+  color: var(--text-mid);
+  line-height: 1.45;
+}
+
+.priority-meta,
+.hotspot-metrics,
+.entity-metrics,
+.corridor-metrics {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  color: var(--text-low);
+  font-size: 0.8rem;
+}
+
+.hotspot-grid {
+  grid-template-columns: 1fr;
+}
+
+.hotspot-card,
+.entity-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: start;
+  padding: 14px;
+}
+
+.corridor-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
+  padding: 14px;
+}
+
+.trace-copy {
+  margin: 0 18px 12px;
+  color: var(--text-mid);
+  line-height: 1.55;
+}
+
+.trace-chip {
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 10px 12px;
+  height: fit-content;
+  font: 600 0.72rem/1.1 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.trace-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+  margin: 12px 18px 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.trace-line span {
+  color: var(--text-low);
+  max-width: 9rem;
+}
+
+.trace-line strong,
+.trace-line a {
+  color: var(--text-high);
+  text-align: right;
+  text-decoration: none;
+  word-break: break-word;
+}
