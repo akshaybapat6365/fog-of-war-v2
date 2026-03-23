@@ -11,6 +11,23 @@ This version is a live battlespace monitor, not a fake incident simulator. The b
 - DVIDS USCENTCOM search when `DVIDS_API_KEY` is configured
 - NASA FIRMS when `FIRMS_MAP_KEY` is configured
 
+## Demo
+
+There is no hosted public demo. Run it locally:
+
+```bash
+npm install
+npm run local:start
+```
+
+Then open:
+
+- UI: `http://127.0.0.1:4601`
+- API: `http://127.0.0.1:4602`
+- readiness: `http://127.0.0.1:4602/api/ready`
+
+The app is considered ready only when the UI is reachable and `/api/ready` returns `200`.
+
 ## Run
 
 ```bash
@@ -24,6 +41,14 @@ Backend API is on `http://127.0.0.1:4602`.
 Readiness is on `http://127.0.0.1:4602/api/ready`.
 
 Use `npm run dev` only when you want foreground UI/API logs for active development.
+
+## Screenshots and Visual Checks
+
+- Browser verification runs through Playwright with `npm run test:e2e`
+- Local runtime screenshots and test artifacts are intentionally ignored from git
+- The repo does not ship secrets, local `.env` files, or runtime logs
+
+If you want fresh screenshots for the README or releases, generate them locally after `npm run local:start`.
 
 ## Env
 
@@ -86,3 +111,7 @@ npm run test:e2e
 - `npm run local:status` returns non-zero unless both the UI root and `/api/ready` are healthy
 - `npm run local:logs` prints the current API/UI log tails from `.runtime/logs/`
 - `npm run local:stop` terminates both local processes and clears the tracked runtime state
+
+## License
+
+[MIT](./LICENSE)
